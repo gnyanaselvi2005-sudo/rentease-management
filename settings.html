@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Settings - RentEase</title>
+  <style>
+
+   body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.settings-container {
+    padding: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.settings-card {
+    width: 320px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.settings-card h2 {
+    margin-top: 0;
+    color: #2c3e50;
+}
+
+.settings-card label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.settings-card input[type="text"],
+.settings-card input[type="email"],
+.settings-card input[type="password"] {
+    width: 100%;
+    padding: 7px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.toggle {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.save-btn {
+    margin-top: 15px;
+    padding: 8px;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    background-color: #3498db;
+    color: white;
+    cursor: pointer;
+}
+
+.save-btn:hover {
+    background-color: #2980b9;
+}
+</style>
+</head>
+<body>
+
+    <header>
+        <h1>Account Settings</h1>
+    </header>
+
+    <div class="settings-container">
+
+        <!-- Change Password -->
+        <div class="settings-card">
+            <h2>Change Password</h2>
+
+            <label>Current Password</label>
+            <input type="password" placeholder="Enter current password">
+
+            <label>New Password</label>
+            <input type="password" placeholder="Enter new password">
+
+            <label>Confirm Password</label>
+            <input type="password" placeholder="Confirm new password">
+
+            <button class="save-btn">Update Password</button>
+        </div>
+
+        <!-- Notification Settings -->
+        <div class="settings-card">
+            <h2>Notification Settings</h2>
+
+            <div class="toggle">
+                <label>Email Notifications</label>
+                <input type="checkbox" checked>
+            </div>
+
+            <div class="toggle">
+                <label>SMS Alerts</label>
+                <input type="checkbox">
+            </div>
+
+            <div class="toggle">
+                <label>Due Reminder Alerts</label>
+                <input type="checkbox" checked>
+            </div>
+
+            <button class="save-btn">Save Preferences</button>
+        </div>
+
+        <!-- Account Info -->
+        <div class="settings-card">
+            <h2>Account Information</h2>
+
+            <label>Full Name</label>
+            <input type="text" value="Gnyana Selvi R">
+
+            <label>Email</label>
+            <input type="email" value="gnyana@email.com">
+
+            <label>Phone</label>
+            <input type="text" value="9876543210">
+
+            <button class="save-btn">Update Profile</button>
+        </div>
+
+    </div>
+
+</body>
+</html>

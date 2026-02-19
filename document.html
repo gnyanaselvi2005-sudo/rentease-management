@@ -1,31 +1,132 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Documents</title>
-<link rel="stylesheet" href="style.css">
-</head>
+    <title>Documents - RentEase</title>
+    <style>
+      body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+}
 
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.document-container {
+    padding: 40px;
+}
+
+.upload-section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.upload-btn {
+    margin-top: 10px;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #3498db;
+    color: white;
+    cursor: pointer;
+}
+
+.upload-btn:hover {
+    background-color: #2980b9;
+}
+
+.document-list h2 {
+    margin-bottom: 15px;
+}
+
+.document-card {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.1);
+}
+
+.document-card p {
+    margin: 5px 0;
+}
+
+.view-btn {
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 8px;
+}
+
+.delete-btn {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.view-btn:hover {
+    background-color: #27ae60;
+}
+
+.delete-btn:hover {
+    background-color: #c0392b;
+}
+    </style>
+</head>
 <body>
 
-<div class="sidebar">
-<a href="dashboard.html">Dashboard</a>
-</div>
+    <header>
+        <h1>Documents</h1>
+    </header>
 
-<section class="main">
-<h1 class="page-title">Documents</h1>
+    <div class="document-container">
 
-<div class="card">
-<p>Lease Agreement.pdf</p>
-<button class="btn">View</button>
-</div>
+        <div class="upload-section">
+            <h2>Upload New Document</h2>
+            <input type="file">
+            <button class="upload-btn">Upload</button>
+        </div>
 
-<div class="card">
-<p>Tenant ID Proof.jpg</p>
-<button class="btn">View</button>
-</div>
+        <div class="document-list">
+            <h2>Uploaded Documents</h2>
 
-</section>
+            <div class="document-card">
+                <p><strong>Lease Agreement - Arun Kumar</strong></p>
+                <p>Uploaded on: 01-Jan-2025</p>
+                <button class="view-btn">View</button>
+                <button class="delete-btn">Delete</button>
+            </div>
+
+            <div class="document-card">
+                <p><strong>ID Proof - Priya Sharma</strong></p>
+                <p>Uploaded on: 05-Jan-2025</p>
+                <button class="view-btn">View</button>
+                <button class="delete-btn">Delete</button>
+            </div>
+
+            <div class="document-card">
+                <p><strong>Rental Agreement - Rahul Singh</strong></p>
+                <p>Uploaded on: 08-Jan-2025</p>
+                <button class="view-btn">View</button>
+                <button class="delete-btn">Delete</button>
+            </div>
+
+        </div>
+
+    </div>
 
 </body>
 </html>
-

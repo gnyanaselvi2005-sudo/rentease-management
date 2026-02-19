@@ -1,0 +1,32 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color: rgb(17, 16, 16);
+    padding: 50px;
+    text-align: center;
+    margin: 30px;
+}
+
+/* Status */
+.paid{
+    background:#f9faf9;
+    color:white;
+    padding: 10px;
+    border-radius:20px;  
+    
+}
+.due{
+    background:#fcfafa;
+    color:white;
+    padding:10px;
+    border-radius:20px;
+    
+}
+

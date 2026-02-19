@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Payment History - RentEase</title>
+    <style>
+ body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.history-container {
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+table {
+    width: 95%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #34495e;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.success {
+    color: green;
+    font-weight: bold;
+}
+
+.pending {
+    color: orange;
+    font-weight: bold;
+}
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Payment History</h1>
+    </header>
+
+    <div class="history-container">
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Payment ID</th>
+                    <th>Tenant Name</th>
+                    <th>Property</th>
+                    <th>Date</th>
+                    <th>Amount</th>
+                    <th>Mode</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>PAY001</td>
+                    <td>Arun Kumar</td>
+                    <td>Green Villa</td>
+                    <td>05-Jan-2025</td>
+                    <td>₹12,000</td>
+                    <td>UPI</td>
+                    <td class="success">Success</td>
+                </tr>
+
+                <tr>
+                    <td>PAY002</td>
+                    <td>Priya Sharma</td>
+                    <td>Blue Residency</td>
+                    <td>07-Jan-2025</td>
+                    <td>₹10,000</td>
+                    <td>Bank Transfer</td>
+                    <td class="success">Success</td>
+                </tr>
+
+                <tr>
+                    <td>PAY003</td>
+                    <td>Rahul Singh</td>
+                    <td>Lake View Apartment</td>
+                    <td>10-Jan-2025</td>
+                    <td>₹15,000</td>
+                    <td>Cash</td>
+                    <td class="pending">Pending</td>
+                </tr>
+            </tbody>
+        </table>
+
+    </div>
+
+</body>
+</html>
+
